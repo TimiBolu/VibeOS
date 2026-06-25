@@ -1,4 +1,4 @@
-# VibeOS
+# VibeOS By Claude
 
 A hobby OS vibecoded completelty from scratch with Claude Code.
 Not everything works, some stuff is not even tested, but most things do. 
